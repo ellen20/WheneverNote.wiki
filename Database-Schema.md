@@ -1,12 +1,12 @@
 # Database Schema
 
-![Untitled (1)](https://user-images.githubusercontent.com/66989321/166163148-b602ce27-9936-439d-9ec3-667c311699f7.png)
+![Untitled (2)](https://user-images.githubusercontent.com/66989321/166163463-c4551b1c-0da5-4e86-bfce-0a9824940466.png)
 
 # `users table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| username      | string(25)    | unique, not null |
+| username      | string(50)    | unique, not null |
 | email         | string(50)    | unique, not null |
 | hashedPassword| string.binary | unique, not null |
 * username, `unique: true`
@@ -17,7 +17,7 @@
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
 | userId        | integer       | unique, not null |
-| title         | string(50)    | not null |
+| title         | string(100)    | not null |
 * `userId` references `users` table
 
 # `notes table`
@@ -27,6 +27,7 @@
 | userId        | integer       | unique, not null |
 | notebookId    | integer       | unique, not null |
 | title         | string(50)    | not null |
+| content       | text          |
 * `userId` references `users` table
 * `notebookId` references `notebook` table
 
