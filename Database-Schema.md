@@ -1,6 +1,6 @@
 # Database Schema
 
-![Untitled (2)](https://user-images.githubusercontent.com/66989321/166163463-c4551b1c-0da5-4e86-bfce-0a9824940466.png)
+![Untitled (3)](https://user-images.githubusercontent.com/66989321/166163506-24ed2672-6b9b-48d8-bec2-dd6e0396c546.png)
 
 # `users table`
 | column names  | data type     | details|
