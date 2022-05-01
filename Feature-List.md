@@ -1,6 +1,6 @@
 # WheneverNote
 
-**WheneverNote**, a website where users can take notes as well as create notebooks whenever they want.
+**WheneverNote**, a website where users can take notes as well as create their notebooks whenever they want.
 
 ## 1. New account creation, log in, log out, and demo login
 * Users can sign up, log in, and log out.
