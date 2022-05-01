@@ -29,3 +29,12 @@
 * `userId` references `users` table
 * `notebookId` references `notebook` table
 
+## Associations
+
++ users table
+  - One to Many: user hasMany notes
+  - One to Many: user hasMany notebook
+
++ notebook table
+  - One to Many: notebook hasMany notes
+
